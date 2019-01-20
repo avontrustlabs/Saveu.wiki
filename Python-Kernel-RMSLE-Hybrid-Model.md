@@ -13,14 +13,16 @@ pi is your prediction of price, and
 ai is the actual sale price for i. 
 log(x) is the natural logarithm of x
 
-1 is 75 and 0.1 is 7.5
+RMSLE - 1 is highsest 75 and 0.1 is 7.5
 
 **PLUS**
 
 25%
 
 Adjust with existing 2,500+ known scam wallet + Added trusted sources
-Size of wallet, transactions, ranking. Most scammy 25 and least 0
+Size of wallet, transactions, ranking. Most scammy is 25 and the least 0
+
+OUTPUT
 
 For every row in the dataset, wallet address and risk score.  Example -
 
