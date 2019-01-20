@@ -1,4 +1,4 @@
-We use Root Mean Squared Logarithmic Error.
+We use Root Mean Squared Logarithmic Error to fit error difference between historical pattern of scams and test subject 
 
 The RMSLE is calculated as
 
@@ -14,3 +14,7 @@ log(x) is the natural logarithm of x
 For every row in the dataset, wallet address and risk score.  Example -
 
 0xbceaa0040764009fdcff407e82ad1f06465fd2c4, 100
+
++
+
+Adjust with existing 2,500+ known scam wallet + Trusted sources
