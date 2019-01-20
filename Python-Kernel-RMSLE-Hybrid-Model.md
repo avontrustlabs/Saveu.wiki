@@ -13,7 +13,7 @@ pi is your prediction of price, and
 ai is the actual sale price for i. 
 log(x) is the natural logarithm of x
 
-RMSLE - 1 is highsest 75 and 0.1 is 7.5
+RMSLE - 1 is highest 75 and 0.1 is 7.5
 
 **PLUS**
 
