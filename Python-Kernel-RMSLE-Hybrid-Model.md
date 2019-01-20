@@ -30,7 +30,7 @@ For every row in the dataset, wallet address and risk score.  Example -
 
 
 
-INITALIZATION
+# INITALIZATION
  
 
 import math import re import sys import time from multiprocessing import Pool
@@ -58,8 +58,8 @@ X = {
     'item_desc': pad_sequences(dataset.seq_item_description, maxlen=maxlengths['MAX_ITEM_DESC_SEQ']),
     'brand_name': np.array(dataset.brand_name), 'category_name': np.array(dataset.category_name),
     'item_condition': np.array(dataset.item_condition_id),
-    'num_vars': np.array(dataset[["shipping", "desc_sentiment", "desc_len", "may_have_pictures"]])
-    #,'num_vars': np.array(dataset[["shipping"]])
+    'num_vars': np.array(dataset[["shipping", "desc_sentiment", "desc_len", "may_have_pictures"]])#,
+    'num_vars': np.array(dataset[["shipping"]])
 }
 return X
 def rmsle_cust(y_true, y_pred): from keras import backend as K
