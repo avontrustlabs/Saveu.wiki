@@ -1,4 +1,4 @@
-We use Root Mean Squared Logarithmic Error to fit error difference between historical pattern of scams and test subject 
+We use Root Mean Squared Logarithmic Error Python based kernel to fit error difference between historical pattern of scams and test subject 
 
 75% weight 
 
