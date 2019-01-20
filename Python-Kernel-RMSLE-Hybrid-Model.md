@@ -4,12 +4,12 @@ We use Root Mean Squared Logarithmic Error Python based kernel to fit error diff
 
 The RMSLE is calculated as
 
-ϵ=1n∑i=1n(log(pi+1)−log(ai+1))2−−−−−−−−−−−−−−−−−−−−−−−−−−√
+ϵ=1n∑i=1n(log(pi+1)−log(ai+1))2√
 Where:
 
 ϵ is the RMSLE value (score)
-n is the total number of observations in the (public/private) data set,
-pi is your prediction of price, and
+n is the total number of observations in the data set,
+pi is your prediction of risk score, and
 ai is the actual sale price for i. 
 log(x) is the natural logarithm of x
 
