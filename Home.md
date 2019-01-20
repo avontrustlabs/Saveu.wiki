@@ -1,5 +1,7 @@
 We use Root Mean Squared Logarithmic Error to fit error difference between historical pattern of scams and test subject 
 
+75% weight 
+
 The RMSLE is calculated as
 
 ϵ=1n∑i=1n(log(pi+1)−log(ai+1))2−−−−−−−−−−−−−−−−−−−−−−−−−−√
@@ -11,10 +13,15 @@ pi is your prediction of price, and
 ai is the actual sale price for i. 
 log(x) is the natural logarithm of x
 
-For every row in the dataset, wallet address and risk score.  Example -
-
-0xbceaa0040764009fdcff407e82ad1f06465fd2c4, 100
+1 is 75 and 0.1 is 7.5
 
 +
 
-Adjust with existing 2,500+ known scam wallet + Trusted sources
+25%
+
+Adjust with existing 2,500+ known scam wallet + Added trusted sources
+Size of wallet, transactions, ranking. Most scammy 25 and least 0
+
+For every row in the dataset, wallet address and risk score.  Example -
+
+0xbceaa0040764009fdcff407e82ad1f06465fd2c4, 100
