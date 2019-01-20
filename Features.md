@@ -1,13 +1,13 @@
-Multiple Query Interface
+Multiple Query Interface supported
 
 Mobile app
 Mobile phone
 Wechat
 Telegram
+Facebook Messenger
 Google Assistant
 and More
-
-Accurate
+ 
 
 No need to submit verification just write in natural language
 
