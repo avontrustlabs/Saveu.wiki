@@ -22,7 +22,7 @@ RMSLE - 1 is highest 75 and 0.1 is 7.5
 Adjust with existing 2,500+ known scam wallet + Added trusted sources
 Size of wallet, transactions, ranking. Most scammy is 25 and the least 0
 
-OUTPUT
+INITALIZATION
 
 For every row in the dataset, wallet address and risk score.  Example -
 
