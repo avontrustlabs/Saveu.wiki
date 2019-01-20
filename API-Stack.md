@@ -1,7 +1,7 @@
-# API calls
+# API calls dependencies using GET Method 
 
 https://etherscamdb.info/api
 
 https://etherscan.io/accounts?l=Phish/Hack
 
-+ proprietary AI/API script
+Proprietary AI/API script
