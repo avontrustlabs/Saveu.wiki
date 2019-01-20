@@ -15,7 +15,7 @@ log(x) is the natural logarithm of x
 
 1 is 75 and 0.1 is 7.5
 
-+
+**PLUS**
 
 25%
 
